@@ -1,6 +1,6 @@
 # Vehicles & Tuning
 
-### Lua
+## Lua
 `game.game:GetActivePlayer():GetOwner():InstallTuningItems(TUNE_ID)`
 
 ## ID 1 - lassiter_v16_roadster
