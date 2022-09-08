@@ -272,6 +272,8 @@ Undefined: [504, 512, 1303]
 
 **1203**
 
+**1204**
+
 Undefined: [501]
 
 ## ID 55 - bolt_truck_scripted_farm
