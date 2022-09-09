@@ -226,11 +226,11 @@ Undefined: [501]
 ## ID 35 - parry_bus
 
 **1201**
-
+![](https://i.ibb.co/DgypyXv/1201.jpg)
 **1202**
-
+![](https://i.ibb.co/xDxT9J1/1202.jpg)
 **1203**
-
+![](https://i.ibb.co/0JRccwL/1203.jpg)
 Undefined: [511]
 
 ## ID 36 - eckhart_crusader
@@ -288,7 +288,7 @@ Undefined: [401]
 Undefined: [502, 1302]
 
 ## ID 47 - betting_office
-
+![](https://i.ibb.co/PF0LYd6/1.jpg)
 Undefined: [401]
 
 ## ID 48 - samson_drifter
