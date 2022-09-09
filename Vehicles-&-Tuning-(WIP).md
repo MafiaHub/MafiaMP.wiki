@@ -3,6 +3,12 @@
 ## Lua
 `game.game:GetActivePlayer():GetOwner():InstallTuningItems(TUNE_ID)`
 
+## Suspension
+[201, 202, 203, 204, 205]
+
+## Something with a spare wheel
+[401, 402, 403б 404, 405]
+
 ## ID 1 - lassiter_v16_roadster
 
 **501**
