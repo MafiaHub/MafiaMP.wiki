@@ -16,7 +16,8 @@
 ![lassiter_v16_roadster501](https://user-images.githubusercontent.com/46726909/189526257-3aaa52f8-3fed-4dc0-84ef-a8302295cd07.jpg)
 **503**
 ![lassiter_v16_roadster503](https://user-images.githubusercontent.com/46726909/189526265-f441bac0-e423-4b57-91f2-973220e87574.jpg)
-Undefined: [501]
+Undefined: [102, 103, 104, 106, 301, 302, 303, 504, 505, 507, 601, 602, 603, 604, 605, 701, 702, 703, 704, 801, 802, 803, 804, 805, 901, 902, 903, 1001, 1002, 1301, 1302, 1303, 1401, 1402, 1501, 1502, 1503, 1504, 1505, 1506, 1507, 1508, 1509, 1601, 1602, 1603, 1604, 1605, 1606, 1607, 1608, 1609, 1701, 1702, 1801, 1802, 1803, 1901, 1902, 1903, 1904, 1905]
+
 
 ## ID 2 - shubert_e_six
 ![shubert_e_six](https://user-images.githubusercontent.com/46726909/189526307-bdddedd6-eba8-4a4e-8086-e96c75e1bb81.jpg)
@@ -26,7 +27,7 @@ Undefined: [501]
 ![shubert_e_six1202](https://user-images.githubusercontent.com/46726909/189526529-ceb3d2e3-9380-4f2b-aa9d-2b0709aac651.jpg)
 **1203**
 ![shubert_e_six1203](https://user-images.githubusercontent.com/46726909/189526544-4ac859c7-8a60-49d3-9bac-6e774f721282.jpg)
-Undefined: [102, 103, 104, 106, 301, 302, 303, 504, 505, 507, 601, 602, 603, 604, 605, 701, 702, 703, 704, 801, 802, 803, 804, 805, 901, 902, 903, 1001, 1002, 1301, 1302, 1303, 1401, 1402, 1501, 1502, 1503, 1504, 1505, 1506, 1507, 1508, 1509, 1601, 1602, 1603, 1604, 1605, 1606, 1607, 1608, 1609, 1701, 1702, 1801, 1802, 1803, 1901, 1902, 1903, 1904, 1905]
+Undefined: [501]
 
 ## ID 3 - bulworth_sentry
 ![bulworth_sentry](https://user-images.githubusercontent.com/46726909/189526181-25b2ab56-356d-4681-adf8-5765b6228883.jpg)
