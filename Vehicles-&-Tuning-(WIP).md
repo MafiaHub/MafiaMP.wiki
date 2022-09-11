@@ -28,7 +28,7 @@ Undefined: [501]
 Undefined: [102, 103, 104, 106, 301, 302, 303, 504, 505, 507, 601, 602, 603, 604, 605, 701, 702, 703, 704, 801, 802, 803, 804, 805, 901, 902, 903, 1001, 1002, 1301, 1302, 1303, 1401, 1402, 1501, 1502, 1503, 1504, 1505, 1506, 1507, 1508, 1509, 1601, 1602, 1603, 1604, 1605, 1606, 1607, 1608, 1609, 1701, 1702, 1801, 1802, 1803, 1901, 1902, 1903, 1904, 1905]
 
 ## ID 3 - bulworth_sentry
-
+![bulworth_sentry](https://user-images.githubusercontent.com/46726909/189526181-25b2ab56-356d-4681-adf8-5765b6228883.jpg)
 Undefined: [401]
 
 ## ID 6 - bolt_ace_pickup
@@ -78,15 +78,15 @@ Undefined: [501]
 ## ID 12 - bolt_truck
 
 **1201**
-
+![bolt_truck1201](https://user-images.githubusercontent.com/46726909/189526154-9ea53a9e-238b-43d1-9c0f-1d8cf484ef9b.jpg)
 **1202**
-
+![bolt_truck1202](https://user-images.githubusercontent.com/46726909/189526156-cd03f663-b253-4482-94cb-7852e4e79e94.jpg)
 **1203**
-
+![bolt_truck1203](https://user-images.githubusercontent.com/46726909/189526160-9373a6f7-96f2-40fe-9b5b-fe2560580042.jpg)
 **1204**
-
+![bolt_truck1204](https://user-images.githubusercontent.com/46726909/189526164-5882e286-f16f-4677-a7fc-8f9f1c34f6b8.jpg)
 **1205**
-
+![bolt_truck1205](https://user-images.githubusercontent.com/46726909/189526170-c94be68d-c79e-4b48-99d1-3296a25bca8f.jpg)
 Undefined: [401, 402, 403, 404, 405]
 
 ## ID 13 - shubert_e_six_p
@@ -192,7 +192,7 @@ Undefined: [101, 102, 103, 104, 105, 106, 301, 302, 303, 501, 502, 503, 504, 505
 Undefined: [401, 501]
 
 ## ID 27 - samson_tanker
-
+![samson_tanker](https://user-images.githubusercontent.com/46726909/189526196-ee61b0c0-5673-44df-ade0-3cfcc0117fa9.jpg)
 Undefined: [401]
 
 ## ID 28 - smith_v12
@@ -206,12 +206,8 @@ Undefined: [401]
 Undefined: [501]
 
 ## ID 29 - bulworth_packhard
-
-**1301**
-
-**1303**
-
-Undefined: [401]
+![bulworth_packhard](https://user-images.githubusercontent.com/46726909/189526178-d322c86a-c848-4855-a3e9-7e5dd92f81b3.jpg)
+Undefined: [401, 1301, 1302]
 
 ## ID 33 - lassiter_v16_appolyon
 
@@ -226,11 +222,11 @@ Undefined: [501]
 ## ID 35 - parry_bus
 
 **1201**
-
+![parry_bus1201](https://user-images.githubusercontent.com/46726909/189526186-7f6d3e98-a290-4cf4-81cf-b6829b0a7c5a.jpg)
 **1202**
-
+![parry_bus1202](https://user-images.githubusercontent.com/46726909/189526188-d2ffb48a-a2fe-48d3-bb52-ecf391c9bc30.jpg)
 **1203**
-
+![parry_bus1203](https://user-images.githubusercontent.com/46726909/189526192-52751d70-b7ca-4cf7-ba95-1d3ecd0391bc.jpg)
 Undefined: [511]
 
 ## ID 36 - eckhart_crusader
@@ -238,7 +234,7 @@ Undefined: [511]
 Undefined: [501]
 
 ## ID 37 - hank_a
-
+![hank_a](https://user-images.githubusercontent.com/46726909/189526184-f3fdbcf1-b691-4d25-aeb1-fa13a18cf5da.jpg)
 Undefined: [511]
 
 ## ID 38 - bolt_delivery_amb
@@ -288,7 +284,7 @@ Undefined: [401]
 Undefined: [502, 1302]
 
 ## ID 47 - betting_office
-
+![betting_office](https://user-images.githubusercontent.com/46726909/189526129-a844a92d-b887-473a-9b42-0b533bd24714.jpg)
 Undefined: [401]
 
 ## ID 48 - samson_drifter
@@ -326,19 +322,19 @@ Undefined: [501]
 ## ID 55 - bolt_truck_scripted_farm
 
 **1201**
-
+![bolt_truck_scripted_farm1201](https://user-images.githubusercontent.com/46726909/189526132-74473546-2754-4a08-b81a-87f01ba6f7a2.jpg)
 **1202**
-
+![bolt_truck_scripted_farm1202](https://user-images.githubusercontent.com/46726909/189526133-6b6a830b-cfbe-4375-be95-f5e9014052b8.jpg)
 **1203**
-
+![bolt_truck_scripted_farm1203](https://user-images.githubusercontent.com/46726909/189526134-0d0bfaa8-e815-4575-8ca3-9df36f49c332.jpg)
 **1204**
-
+![bolt_truck_scripted_farm1204](https://user-images.githubusercontent.com/46726909/189526139-e6c3db3e-5894-4cdc-9b8e-86a3e9904c7a.jpg)
 **1205**
-
+![bolt_truck_scripted_farm1205](https://user-images.githubusercontent.com/46726909/189526149-c5de3632-c4af-48e6-ac24-9859de751f56.jpg)
 Undefined: [401, 402, 403, 404, 405]
 
 ## ID 63 - box_trailer
-
+![box_trailer](https://user-images.githubusercontent.com/46726909/189526176-c1ebb447-b3e7-4ff1-8917-83db3d888a7d.jpg)
 Undefined: [1201, 1202, 1203]
 
 ## ID 80 - smith_moray
