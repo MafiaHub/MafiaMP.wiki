@@ -1,5 +1,3 @@
-# Vehicles & Tuning
-
 ## Info
 **Lua**\
 `game.game:GetActivePlayer():GetOwner():InstallTuningItems(TUNE_ID)`
