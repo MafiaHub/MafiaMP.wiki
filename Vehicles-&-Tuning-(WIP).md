@@ -3,7 +3,8 @@
 `game.game:GetActivePlayer():GetOwner():InstallTuningItems(TUNE_ID)`
 
 **Suspension**
-[201, 202, 203, 204, 205]
+[201, 202, 203, 204, 205]\
+![suspension](https://user-images.githubusercontent.com/46726909/190880786-d52cb69c-e72a-44a5-a396-85123e65f0ae.gif)
 
 **Something with a spare wheel**
 [401, 402, 403, 404, 405]
